@@ -18,7 +18,7 @@ Daml model 0.0.6 · `dpm test --package-root tests` (21 transactions, 5 must-fai
 
 ## Details
 
-Built solo for HackCanton Season 3 (RWA & Business Workflows track). Submitted 2026-10-05; judging is in progress.
+Built solo for HackCanton Season 3 (RWA & Business Workflows track). Submitted 2026-10-05; shortlisted in the top 25, not selected for the final 12.
 
 ### The problem
 
